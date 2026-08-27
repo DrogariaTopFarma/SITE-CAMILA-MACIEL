@@ -1,0 +1,3255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5" />
+    <title>Camilla Maciel | Harmonização e Preenchimento Labial</title>
+    <meta name="description" content="Harmonização facial e corporal, preenchimento labial e acompanhamento para emagrecimento em Duque de Caxias (Vilar dos Teles) e São João de Meriti – RJ. Agende sua avaliação." />
+    <meta name="theme-color" content="#0A2740" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <style>
+        /* =========================================================
+           1. RESET E VARIÁVEIS DE COR (NOVA IDENTIDADE VISUAL)
+           Azul-marinho predominante + dourado como destaque.
+           ========================================================= */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Azuis */
+            --navy-900: #061826;   /* mais profundo — rodapé e hero */
+            --navy-800: #0A2740;   /* azul-marinho principal */
+            --navy-700: #0F3B5C;   /* azul médio */
+            --navy-600: #14567E;   /* azul do brilho do logo */
+
+            /* Dourados */
+            --gold-700: #8C6B2F;
+            --gold-500: #C9A24E;   /* dourado principal */
+            --gold-300: #E7CE8F;
+            --gold-100: #F5E9C8;
+
+            /* Neutros */
+            --white: #FFFFFF;
+            --mist-50: #F5F8FA;    /* fundo secundário levemente azulado */
+            --mist-100: #EDF2F6;
+            --mist-200: #DFE7EE;   /* bordas */
+            --ink: #0B1A26;        /* texto principal */
+            --ink-soft: #4A6274;   /* texto secundário */
+            --whats: #25D366;
+
+            --radius-sm: 10px;
+            --radius: 16px;
+            --radius-lg: 24px;
+            --shadow-sm: 0 2px 10px rgba(6, 24, 38, .06);
+            --shadow: 0 10px 30px rgba(6, 24, 38, .10);
+            --shadow-lg: 0 24px 60px rgba(6, 24, 38, .28);
+            --ease: cubic-bezier(.22, .61, .36, 1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            background: var(--white);
+            color: var(--ink);
+            line-height: 1.65;
+            font-weight: 400;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        body.no-scroll {
+            overflow: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .container-slim {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Acessibilidade: link para pular direto ao conteúdo */
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            background: var(--gold-500);
+            color: var(--navy-900);
+            padding: .75rem 1.25rem;
+            z-index: 999;
+            font-weight: 600;
+        }
+
+        .skip-link:focus {
+            left: 1rem;
+            top: 1rem;
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--gold-500);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+
+        /* =========================================================
+           2. TIPOGRAFIA
+           ========================================================= */
+        h1, h2, h3, h4 {
+            font-family: "Playfair Display", serif;
+            font-weight: 600;
+            line-height: 1.18;
+            letter-spacing: -0.01em;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: .6rem;
+            font-family: "Inter", sans-serif;
+            font-size: .72rem;
+            font-weight: 600;
+            letter-spacing: .22em;
+            text-transform: uppercase;
+            color: var(--gold-700);
+            margin-bottom: 1rem;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            border: 2px solid var(--gold-500);
+            flex: none;
+        }
+
+        .eyebrow-light {
+            color: var(--gold-300);
+        }
+
+        .section-title {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(1.9rem, 4vw, 2.6rem);
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--navy-800);
+        }
+
+        .section-title em {
+            font-style: italic;
+            color: var(--gold-700);
+        }
+
+        .section-title-light {
+            color: var(--white);
+        }
+
+        .section-title-light em {
+            color: var(--gold-300);
+        }
+
+        .lead {
+            font-size: 1.08rem;
+            color: var(--ink-soft);
+            max-width: 62ch;
+        }
+
+        .lead-light {
+            color: rgba(255, 255, 255, .78);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-center .lead {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Marcador para conteúdo que ainda falta ser informado */
+        .preencher {
+            background: rgba(201, 162, 78, .14);
+            border-bottom: 1px dashed var(--gold-500);
+            color: var(--gold-700);
+            font-weight: 600;
+            padding: 0 .25rem;
+            border-radius: 3px;
+        }
+
+        /* =========================================================
+           3. BOTÕES
+           ========================================================= */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: .6rem;
+            font-family: "Inter", sans-serif;
+            font-weight: 600;
+            padding: 0.95rem 2.2rem;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: transform .25s var(--ease), box-shadow .25s var(--ease), background .25s var(--ease), color .25s var(--ease), border-color .25s var(--ease);
+            font-size: 1rem;
+            text-align: center;
+            letter-spacing: .01em;
+            min-height: 52px;
+            line-height: 1.2;
+        }
+
+        .btn-sm {
+            padding: .7rem 1.5rem;
+            font-size: .92rem;
+            min-height: 44px;
+        }
+
+        .btn-lg {
+            padding: 1.1rem 2.6rem;
+            font-size: 1.05rem;
+            min-height: 58px;
+        }
+
+        .btn-block {
+            width: 100%;
+        }
+
+        /* Botão dourado — ação principal */
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold-700), var(--gold-500) 45%, var(--gold-300));
+            color: var(--navy-900);
+            box-shadow: 0 8px 22px rgba(140, 107, 47, .28);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 32px rgba(140, 107, 47, .38);
+        }
+
+        /* Botão azul-marinho */
+        .btn-navy {
+            background: var(--navy-800);
+            color: var(--white);
+        }
+
+        .btn-navy:hover {
+            background: var(--navy-700);
+            transform: translateY(-2px);
+        }
+
+        /* Botão WhatsApp (mantém o verde para reconhecimento) */
+        .btn-whatsapp {
+            background: var(--whats);
+            color: #fff;
+            box-shadow: 0 8px 22px rgba(37, 211, 102, .3);
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 32px rgba(37, 211, 102, .4);
+        }
+
+        /* Botão contornado */
+        .btn-outline {
+            background: transparent;
+            border: 1.5px solid var(--gold-500);
+            color: var(--gold-700);
+        }
+
+        .btn-outline:hover {
+            background: var(--gold-500);
+            color: var(--navy-900);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-light {
+            background: transparent;
+            border: 1.5px solid rgba(231, 206, 143, .55);
+            color: var(--gold-100);
+        }
+
+        .btn-outline-light:hover {
+            background: rgba(231, 206, 143, .12);
+            border-color: var(--gold-300);
+            transform: translateY(-2px);
+        }
+
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .text-center .btn-group {
+            justify-content: center;
+        }
+
+        /* =========================================================
+           4. EMBLEMA (assinatura visual inspirada no logo CM)
+           ========================================================= */
+        .emblema {
+            position: relative;
+            width: min(360px, 78vw);
+            aspect-ratio: 1;
+            margin: 0 auto;
+        }
+
+        .emblema::before {
+            content: "";
+            position: absolute;
+            inset: -14%;
+            border-radius: 50%;
+            background: radial-gradient(circle at 50% 45%, rgba(20, 86, 126, .95), rgba(10, 39, 64, .35) 55%, rgba(6, 24, 38, 0) 72%);
+            z-index: 0;
+        }
+
+        .emblema svg {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            height: 100%;
+            overflow: visible;
+        }
+
+        .emblema-arco {
+            font-family: "Inter", sans-serif;
+            font-size: 15px;
+            font-weight: 500;
+            letter-spacing: .42em;
+            fill: var(--gold-300);
+        }
+
+        .emblema-monograma {
+            font-family: "Playfair Display", serif;
+            font-style: italic;
+            font-size: 104px;
+            fill: url(#gradOuro);
+        }
+
+        /* =========================================================
+           5. CABEÇALHO E NAVEGAÇÃO
+           ========================================================= */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 500;
+            background: rgba(6, 24, 38, .92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(201, 162, 78, .22);
+            transition: background .3s var(--ease);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            min-height: 76px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: .75rem;
+            flex: none;
+        }
+
+        .brand-mark {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 1.5px solid var(--gold-500);
+            display: grid;
+            place-items: center;
+            font-family: "Playfair Display", serif;
+            font-style: italic;
+            font-size: 1.05rem;
+            color: var(--gold-300);
+            flex: none;
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.1;
+        }
+
+        .brand-text strong {
+            font-family: "Playfair Display", serif;
+            font-weight: 600;
+            font-size: 1.12rem;
+            color: var(--white);
+        }
+
+        .brand-text small {
+            font-size: .62rem;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+            color: var(--gold-300);
+            font-weight: 500;
+        }
+
+        .site-nav {
+            display: flex;
+            align-items: center;
+            gap: 1.9rem;
+        }
+
+        .site-nav a {
+            font-size: .93rem;
+            font-weight: 500;
+            color: rgba(255, 255, 255, .8);
+            position: relative;
+            padding: .35rem 0;
+            transition: color .25s var(--ease);
+        }
+
+        .site-nav a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            height: 1.5px;
+            width: 0;
+            background: var(--gold-500);
+            transition: width .3s var(--ease);
+        }
+
+        .site-nav a:hover,
+        .site-nav a.ativo {
+            color: var(--white);
+        }
+
+        .site-nav a:hover::after,
+        .site-nav a.ativo::after {
+            width: 100%;
+        }
+
+        .nav-toggle {
+            display: none;
+            background: transparent;
+            border: 1px solid rgba(201, 162, 78, .4);
+            color: var(--gold-300);
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            cursor: pointer;
+        }
+
+        @media (max-width: 980px) {
+            .site-nav {
+                position: fixed;
+                inset: 76px 0 auto 0;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                background: var(--navy-900);
+                border-bottom: 1px solid rgba(201, 162, 78, .22);
+                padding: .5rem 1.5rem 1.75rem;
+                transform: translateY(-120%);
+                transition: transform .35s var(--ease);
+                max-height: calc(100vh - 76px);
+                overflow-y: auto;
+            }
+
+            .site-nav.aberto {
+                transform: translateY(0);
+            }
+
+            .site-nav a {
+                padding: .95rem 0;
+                border-bottom: 1px solid rgba(255, 255, 255, .07);
+                font-size: 1rem;
+            }
+
+            .site-nav a::after {
+                display: none;
+            }
+
+            .nav-cta {
+                margin-top: 1.25rem;
+                width: 100%;
+            }
+
+            .nav-toggle {
+                display: grid;
+                place-items: center;
+            }
+        }
+
+        /* =========================================================
+           6. SISTEMA DE PÁGINAS (navegação sem recarregar)
+           ========================================================= */
+        .pagina {
+            display: none;
+        }
+
+        .pagina.ativa {
+            display: block;
+            animation: entradaPagina .5s var(--ease) both;
+        }
+
+        @keyframes entradaPagina {
+            from { opacity: 0; transform: translateY(12px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .secao {
+            padding: 5.5rem 0;
+        }
+
+        .secao-compacta {
+            padding: 4rem 0;
+        }
+
+        .secao-clara {
+            background: var(--mist-50);
+        }
+
+        .secao-escura {
+            background: var(--navy-800);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .secao-escura::after {
+            content: "";
+            position: absolute;
+            width: 620px;
+            height: 620px;
+            right: -220px;
+            top: -260px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(20, 86, 126, .55), rgba(20, 86, 126, 0) 70%);
+            pointer-events: none;
+        }
+
+        .secao-escura .container,
+        .secao-escura .container-slim {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Revelação suave ao rolar */
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity .7s var(--ease), transform .7s var(--ease);
+        }
+
+        .reveal.visivel {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* =========================================================
+           7. HERO DA HOME
+           ========================================================= */
+        .hero {
+            background: linear-gradient(160deg, var(--navy-900) 0%, var(--navy-800) 48%, var(--navy-700) 100%);
+            color: var(--white);
+            padding: 5rem 0 5.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 78% 42%, rgba(20, 86, 126, .7), rgba(6, 24, 38, 0) 62%);
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1.05fr .95fr;
+            gap: 3.5rem;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.4rem, 5.2vw, 3.9rem);
+            color: var(--white);
+            margin-bottom: 1.4rem;
+        }
+
+        .hero h1 em {
+            font-style: italic;
+            color: var(--gold-300);
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, .8);
+            max-width: 52ch;
+        }
+
+        .hero-locais {
+            display: flex;
+            align-items: center;
+            gap: .55rem;
+            margin-top: 1.6rem;
+            font-size: .9rem;
+            color: rgba(255, 255, 255, .65);
+        }
+
+        .hero-locais i {
+            color: var(--gold-500);
+        }
+
+        .filete {
+            width: 64px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold-500), rgba(201, 162, 78, 0));
+            margin: 1.6rem 0;
+            border: none;
+        }
+
+        .filete-centro {
+            margin: 1.6rem auto;
+            background: linear-gradient(90deg, rgba(201, 162, 78, 0), var(--gold-500), rgba(201, 162, 78, 0));
+        }
+
+        @media (max-width: 900px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+                text-align: center;
+            }
+
+            .hero p, .hero .lead {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero .btn-group, .hero-locais {
+                justify-content: center;
+            }
+
+            .filete {
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+
+        /* =========================================================
+           8. FAIXA DE PILARES
+           ========================================================= */
+        .pilares {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+        }
+
+        .pilar {
+            text-align: center;
+            padding: 1.5rem 1rem;
+        }
+
+        .pilar i {
+            font-size: 1.35rem;
+            color: var(--gold-500);
+            width: 62px;
+            height: 62px;
+            display: grid;
+            place-items: center;
+            margin: 0 auto 1rem;
+            border-radius: 50%;
+            border: 1px solid rgba(201, 162, 78, .45);
+        }
+
+        .pilar h3 {
+            font-size: 1.05rem;
+            color: var(--navy-800);
+            margin-bottom: .4rem;
+        }
+
+        .pilar p {
+            font-size: .9rem;
+            color: var(--ink-soft);
+        }
+
+        @media (max-width: 860px) {
+            .pilares { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (max-width: 460px) {
+            .pilares { grid-template-columns: 1fr; }
+        }
+
+        /* =========================================================
+           9. CARDS DE PROCEDIMENTOS
+           ========================================================= */
+        .grid-procedimentos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(258px, 1fr));
+            gap: 1.75rem;
+            margin-top: 3rem;
+        }
+
+        .card-proc {
+            background: var(--white);
+            border: 1px solid var(--mist-200);
+            border-radius: var(--radius-lg);
+            padding: 2.25rem 1.75rem;
+            display: flex;
+            flex-direction: column;
+            transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-proc::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--gold-700), var(--gold-300), var(--gold-500));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform .4s var(--ease);
+        }
+
+        .card-proc:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow);
+            border-color: rgba(201, 162, 78, .5);
+        }
+
+        .card-proc:hover::before {
+            transform: scaleX(1);
+        }
+
+        .card-proc-icone {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: 1px solid rgba(201, 162, 78, .5);
+            display: grid;
+            place-items: center;
+            color: var(--gold-700);
+            font-size: 1.3rem;
+            margin-bottom: 1.4rem;
+        }
+
+        .card-proc h3 {
+            font-size: 1.35rem;
+            color: var(--navy-800);
+            margin-bottom: .7rem;
+        }
+
+        .card-proc p {
+            font-size: .95rem;
+            color: var(--ink-soft);
+            flex: 1;
+            margin-bottom: 1.5rem;
+        }
+
+        .link-seta {
+            display: inline-flex;
+            align-items: center;
+            gap: .5rem;
+            font-weight: 600;
+            font-size: .92rem;
+            color: var(--gold-700);
+            transition: gap .25s var(--ease);
+        }
+
+        .link-seta:hover {
+            gap: .85rem;
+        }
+
+        /* =========================================================
+           10. ETAPAS (numeração = sequência real do atendimento)
+           ========================================================= */
+        .etapas {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+            counter-reset: etapa;
+        }
+
+        .etapa {
+            position: relative;
+            padding-top: 2.75rem;
+            border-top: 1px solid rgba(201, 162, 78, .35);
+        }
+
+        .etapa::before {
+            counter-increment: etapa;
+            content: "0" counter(etapa);
+            position: absolute;
+            top: 1rem;
+            left: 0;
+            font-family: "Playfair Display", serif;
+            font-size: 1.35rem;
+            color: var(--gold-500);
+        }
+
+        .etapa h3 {
+            font-size: 1.2rem;
+            margin-bottom: .55rem;
+            color: inherit;
+        }
+
+        .secao-escura .etapa h3 {
+            color: var(--white);
+        }
+
+        .etapa p {
+            font-size: .95rem;
+            color: var(--ink-soft);
+        }
+
+        .secao-escura .etapa p {
+            color: rgba(255, 255, 255, .72);
+        }
+
+        @media (max-width: 780px) {
+            .etapas { grid-template-columns: 1fr; gap: 1.5rem; }
+        }
+
+        /* =========================================================
+           11. PÁGINA INTERNA — CABEÇALHO
+           ========================================================= */
+        .cabecalho-pagina {
+            background: linear-gradient(150deg, var(--navy-900), var(--navy-700));
+            color: var(--white);
+            padding: 4rem 0 3.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cabecalho-pagina::after {
+            content: "";
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            right: -140px;
+            bottom: -220px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(20, 86, 126, .6), rgba(20, 86, 126, 0) 70%);
+        }
+
+        .cabecalho-pagina .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cabecalho-pagina h1 {
+            font-size: clamp(2rem, 4.6vw, 3rem);
+            color: var(--white);
+            margin-bottom: .9rem;
+        }
+
+        .cabecalho-pagina h1 em {
+            font-style: italic;
+            color: var(--gold-300);
+        }
+
+        .cabecalho-pagina p {
+            color: rgba(255, 255, 255, .78);
+            max-width: 62ch;
+        }
+
+        .migalhas {
+            font-size: .82rem;
+            color: rgba(255, 255, 255, .55);
+            margin-bottom: 1.1rem;
+            display: flex;
+            gap: .5rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .migalhas a:hover {
+            color: var(--gold-300);
+        }
+
+        /* =========================================================
+           12. BLOCOS DE CONTEÚDO
+           ========================================================= */
+        .duas-colunas {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3.5rem;
+            align-items: center;
+        }
+
+        @media (max-width: 900px) {
+            .duas-colunas { grid-template-columns: 1fr; gap: 2.5rem; }
+        }
+
+        .bloco-texto h3 {
+            font-size: 1.35rem;
+            color: var(--navy-800);
+            margin: 2rem 0 .75rem;
+        }
+
+        .bloco-texto p {
+            color: var(--ink-soft);
+            margin-bottom: 1rem;
+        }
+
+        .bloco-texto p:first-of-type {
+            font-size: 1.05rem;
+        }
+
+        .lista-check {
+            display: grid;
+            gap: .85rem;
+            margin: 1.25rem 0;
+        }
+
+        .lista-check li {
+            display: flex;
+            gap: .8rem;
+            align-items: flex-start;
+            color: var(--ink-soft);
+            font-size: .97rem;
+        }
+
+        .lista-check li i {
+            color: var(--gold-500);
+            margin-top: .3rem;
+            flex: none;
+            font-size: .85rem;
+        }
+
+        .moldura-foto {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            background: linear-gradient(150deg, var(--navy-800), var(--navy-600));
+            aspect-ratio: 4 / 5;
+            display: grid;
+            place-items: center;
+            text-align: center;
+            padding: 2rem;
+            color: rgba(255, 255, 255, .6);
+            font-size: .9rem;
+            border: 1px solid rgba(201, 162, 78, .35);
+        }
+
+        .moldura-foto i {
+            display: block;
+            font-size: 2rem;
+            color: var(--gold-500);
+            margin-bottom: .9rem;
+        }
+
+        .citacao {
+            border-left: 2px solid var(--gold-500);
+            padding: .35rem 0 .35rem 1.5rem;
+            font-family: "Playfair Display", serif;
+            font-style: italic;
+            font-size: 1.25rem;
+            color: var(--navy-800);
+            margin: 2rem 0;
+        }
+
+        .aviso {
+            display: flex;
+            gap: .9rem;
+            align-items: flex-start;
+            background: var(--mist-50);
+            border: 1px solid var(--mist-200);
+            border-left: 3px solid var(--gold-500);
+            border-radius: var(--radius-sm);
+            padding: 1.15rem 1.35rem;
+            font-size: .9rem;
+            color: var(--ink-soft);
+            margin-top: 2rem;
+        }
+
+        .aviso i {
+            color: var(--gold-700);
+            margin-top: .2rem;
+        }
+
+        /* =========================================================
+           13. FAQ (sanfona)
+           ========================================================= */
+        .faq {
+            display: grid;
+            gap: .9rem;
+            margin-top: 2.5rem;
+        }
+
+        .faq-item {
+            background: var(--white);
+            border: 1px solid var(--mist-200);
+            border-radius: var(--radius);
+            overflow: hidden;
+            transition: border-color .25s var(--ease), box-shadow .25s var(--ease);
+        }
+
+        .faq-item.aberto {
+            border-color: rgba(201, 162, 78, .55);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .faq-pergunta {
+            width: 100%;
+            background: transparent;
+            border: none;
+            text-align: left;
+            font-family: "Inter", sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--navy-800);
+            padding: 1.25rem 1.4rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            min-height: 58px;
+        }
+
+        .faq-pergunta i {
+            color: var(--gold-500);
+            font-size: .9rem;
+            transition: transform .3s var(--ease);
+            flex: none;
+        }
+
+        .faq-item.aberto .faq-pergunta i {
+            transform: rotate(180deg);
+        }
+
+        .faq-resposta {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height .35s var(--ease);
+        }
+
+        .faq-resposta div {
+            padding: 0 1.4rem 1.35rem;
+            color: var(--ink-soft);
+            font-size: .96rem;
+        }
+
+        /* =========================================================
+           14. CONTEÚDOS / CONTATO
+           ========================================================= */
+        .grid-conteudos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.75rem;
+            margin-top: 3rem;
+        }
+
+        .card-conteudo {
+            border: 1px solid var(--mist-200);
+            border-radius: var(--radius);
+            padding: 1.9rem 1.6rem;
+            background: var(--white);
+            transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+        }
+
+        .card-conteudo:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .card-conteudo .tag {
+            display: inline-block;
+            font-size: .68rem;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+            font-weight: 600;
+            color: var(--gold-700);
+            margin-bottom: .8rem;
+        }
+
+        .card-conteudo h3 {
+            font-size: 1.15rem;
+            color: var(--navy-800);
+            margin-bottom: .6rem;
+        }
+
+        .card-conteudo p {
+            font-size: .93rem;
+            color: var(--ink-soft);
+        }
+
+        .grid-contato {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .card-contato {
+            background: var(--white);
+            border: 1px solid var(--mist-200);
+            border-radius: var(--radius);
+            padding: 2rem 1.6rem;
+            text-align: center;
+            transition: transform .3s var(--ease), border-color .3s var(--ease);
+        }
+
+        .card-contato:hover {
+            transform: translateY(-4px);
+            border-color: rgba(201, 162, 78, .5);
+        }
+
+        .card-contato i {
+            font-size: 1.2rem;
+            color: var(--gold-700);
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            border: 1px solid rgba(201, 162, 78, .45);
+            display: grid;
+            place-items: center;
+            margin: 0 auto 1.1rem;
+        }
+
+        .card-contato h3 {
+            font-size: 1.08rem;
+            color: var(--navy-800);
+            margin-bottom: .45rem;
+        }
+
+        .card-contato p {
+            font-size: .93rem;
+            color: var(--ink-soft);
+            word-break: break-word;
+        }
+
+        /* =========================================================
+           15. TEXTO LEGAL (política de privacidade)
+           ========================================================= */
+        .texto-legal h2 {
+            font-size: 1.4rem;
+            color: var(--navy-800);
+            margin: 2.5rem 0 .85rem;
+        }
+
+        .texto-legal h2:first-child {
+            margin-top: 0;
+        }
+
+        .texto-legal p,
+        .texto-legal li {
+            color: var(--ink-soft);
+            margin-bottom: .9rem;
+            font-size: .98rem;
+        }
+
+        .texto-legal ul {
+            list-style: disc;
+            padding-left: 1.4rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .texto-legal li {
+            margin-bottom: .5rem;
+        }
+
+        /* =========================================================
+           16. CHAMADA FINAL
+           ========================================================= */
+        .chamada-final {
+            background: linear-gradient(140deg, var(--navy-900), var(--navy-700) 60%, var(--navy-600));
+            color: var(--white);
+            padding: 5rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .chamada-final::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 50% 120%, rgba(201, 162, 78, .22), rgba(201, 162, 78, 0) 60%);
+        }
+
+        .chamada-final .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .chamada-final h2 {
+            font-size: clamp(1.9rem, 4vw, 2.7rem);
+            margin-bottom: 1rem;
+        }
+
+        .chamada-final h2 em {
+            font-style: italic;
+            color: var(--gold-300);
+        }
+
+        .chamada-final p {
+            color: rgba(255, 255, 255, .78);
+            max-width: 56ch;
+            margin: 0 auto;
+        }
+
+        /* =========================================================
+           17. RODAPÉ
+           ========================================================= */
+        .site-footer {
+            background: var(--navy-900);
+            color: rgba(255, 255, 255, .68);
+            padding: 4rem 0 2rem;
+            font-size: .93rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
+            gap: 2.5rem;
+        }
+
+        .site-footer h4 {
+            font-family: "Inter", sans-serif;
+            font-size: .74rem;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+            color: var(--gold-300);
+            margin-bottom: 1.15rem;
+            font-weight: 600;
+        }
+
+        .site-footer .brand-text strong {
+            font-size: 1.2rem;
+        }
+
+        .footer-sobre p {
+            margin-top: 1.1rem;
+            max-width: 34ch;
+            font-size: .9rem;
+        }
+
+        .footer-links {
+            display: grid;
+            gap: .65rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--gold-300);
+        }
+
+        .footer-contato li {
+            display: flex;
+            gap: .7rem;
+            margin-bottom: .8rem;
+            align-items: flex-start;
+        }
+
+        .footer-contato i {
+            color: var(--gold-500);
+            margin-top: .28rem;
+            flex: none;
+            width: 16px;
+        }
+
+        .redes {
+            display: flex;
+            gap: .7rem;
+            margin-top: 1.3rem;
+        }
+
+        .redes a,
+        .redes button {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 1px solid rgba(201, 162, 78, .4);
+            background: transparent;
+            display: grid;
+            place-items: center;
+            color: var(--gold-300);
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background .25s var(--ease), color .25s var(--ease), transform .25s var(--ease);
+        }
+
+        .redes a:hover,
+        .redes button:hover {
+            background: var(--gold-500);
+            color: var(--navy-900);
+            transform: translateY(-3px);
+        }
+
+        .footer-base {
+            margin-top: 3rem;
+            padding-top: 1.75rem;
+            border-top: 1px solid rgba(255, 255, 255, .1);
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            flex-wrap: wrap;
+            font-size: .84rem;
+            color: rgba(255, 255, 255, .5);
+        }
+
+        .footer-base a:hover {
+            color: var(--gold-300);
+        }
+
+        @media (max-width: 900px) {
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 560px) {
+            .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+            .footer-base { flex-direction: column; }
+        }
+
+        /* =========================================================
+           18. BOTÃO FLUTUANTE DO WHATSAPP
+           ========================================================= */
+        .whatsapp-flutuante {
+            position: fixed;
+            right: 1.25rem;
+            bottom: 1.25rem;
+            z-index: 600;
+            width: 62px;
+            height: 62px;
+            border-radius: 50%;
+            background: var(--whats);
+            color: #fff;
+            border: 2px solid rgba(231, 206, 143, .75);
+            display: grid;
+            place-items: center;
+            font-size: 1.7rem;
+            cursor: pointer;
+            box-shadow: 0 12px 28px rgba(6, 24, 38, .35);
+            transition: transform .25s var(--ease), box-shadow .25s var(--ease);
+        }
+
+        .whatsapp-flutuante:hover {
+            transform: scale(1.07);
+            box-shadow: 0 16px 36px rgba(6, 24, 38, .45);
+        }
+
+        .whatsapp-flutuante::after {
+            content: "";
+            position: absolute;
+            inset: -6px;
+            border-radius: 50%;
+            border: 2px solid rgba(37, 211, 102, .45);
+            animation: pulso 2.6s var(--ease) infinite;
+        }
+
+        @keyframes pulso {
+            0%   { transform: scale(1);    opacity: .8; }
+            70%  { transform: scale(1.35); opacity: 0; }
+            100% { transform: scale(1.35); opacity: 0; }
+        }
+
+        /* =========================================================
+           19. MODAL INTELIGENTE DE AGENDAMENTO
+           ========================================================= */
+        .modal-fundo {
+            position: fixed;
+            inset: 0;
+            z-index: 900;
+            background: rgba(6, 24, 38, .72);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity .3s var(--ease), visibility .3s var(--ease);
+        }
+
+        .modal-fundo.aberto {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal {
+            background: var(--white);
+            width: 100%;
+            max-width: 520px;
+            max-height: calc(100vh - 2rem);
+            max-height: calc(100dvh - 2rem);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(201, 162, 78, .45);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            transform: translateY(24px) scale(.97);
+            opacity: 0;
+            transition: transform .35s var(--ease), opacity .35s var(--ease);
+        }
+
+        .modal-fundo.aberto .modal {
+            transform: translateY(0) scale(1);
+            opacity: 1;
+        }
+
+        .modal-topo {
+            background: linear-gradient(140deg, var(--navy-900), var(--navy-700));
+            color: var(--white);
+            padding: 1.9rem 1.75rem 1.7rem;
+            position: relative;
+            flex: none;
+        }
+
+        .modal-topo::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold-700), var(--gold-300), var(--gold-500));
+        }
+
+        .modal-topo h2 {
+            font-size: 1.6rem;
+            margin-bottom: .5rem;
+        }
+
+        .modal-topo h2 em {
+            font-style: italic;
+            color: var(--gold-300);
+        }
+
+        .modal-topo p {
+            font-size: .93rem;
+            color: rgba(255, 255, 255, .78);
+            max-width: 40ch;
+        }
+
+        .modal-fechar {
+            position: absolute;
+            top: .9rem;
+            right: .9rem;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, .1);
+            border: 1px solid rgba(255, 255, 255, .2);
+            color: var(--white);
+            font-size: 1rem;
+            cursor: pointer;
+            display: grid;
+            place-items: center;
+            transition: background .25s var(--ease);
+        }
+
+        .modal-fechar:hover {
+            background: rgba(255, 255, 255, .22);
+        }
+
+        .modal-corpo {
+            padding: 1.75rem;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+            flex: 1;
+        }
+
+        .campo {
+            margin-bottom: 1.5rem;
+        }
+
+        .campo label.rotulo {
+            display: block;
+            font-size: .82rem;
+            font-weight: 600;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            color: var(--navy-800);
+            margin-bottom: .6rem;
+        }
+
+        .campo input[type="text"] {
+            width: 100%;
+            font-family: "Inter", sans-serif;
+            font-size: 1rem;
+            padding: .95rem 1.1rem;
+            border: 1.5px solid var(--mist-200);
+            border-radius: var(--radius-sm);
+            background: var(--mist-50);
+            color: var(--ink);
+            transition: border-color .25s var(--ease), background .25s var(--ease);
+            min-height: 54px;
+        }
+
+        .campo input[type="text"]::placeholder {
+            color: #9BB0BF;
+        }
+
+        .campo input[type="text"]:focus {
+            outline: none;
+            border-color: var(--gold-500);
+            background: var(--white);
+            box-shadow: 0 0 0 3px rgba(201, 162, 78, .18);
+        }
+
+        .campo input[type="text"].erro {
+            border-color: #C0392B;
+            background: #FDF3F2;
+        }
+
+        .opcoes {
+            display: grid;
+            gap: .6rem;
+        }
+
+        .opcao {
+            display: flex;
+            align-items: center;
+            gap: .85rem;
+            padding: .9rem 1.05rem;
+            border: 1.5px solid var(--mist-200);
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            font-size: .97rem;
+            color: var(--ink);
+            background: var(--white);
+            transition: border-color .2s var(--ease), background .2s var(--ease);
+            min-height: 54px;
+            user-select: none;
+        }
+
+        .opcao:hover {
+            border-color: rgba(201, 162, 78, .6);
+            background: var(--mist-50);
+        }
+
+        .opcao input {
+            position: absolute;
+            opacity: 0;
+            width: 1px;
+            height: 1px;
+        }
+
+        .marca {
+            width: 24px;
+            height: 24px;
+            border-radius: 7px;
+            border: 1.5px solid var(--mist-200);
+            display: grid;
+            place-items: center;
+            flex: none;
+            transition: background .2s var(--ease), border-color .2s var(--ease);
+        }
+
+        .marca::after {
+            content: "\f00c";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            font-size: .68rem;
+            color: var(--navy-900);
+            opacity: 0;
+            transform: scale(.5);
+            transition: opacity .2s var(--ease), transform .2s var(--ease);
+        }
+
+        .opcao input:checked ~ .marca {
+            background: linear-gradient(135deg, var(--gold-700), var(--gold-300));
+            border-color: var(--gold-500);
+        }
+
+        .opcao input:checked ~ .marca::after {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .opcao:has(input:checked) {
+            border-color: var(--gold-500);
+            background: rgba(201, 162, 78, .08);
+        }
+
+        .opcao input:focus-visible ~ .marca {
+            outline: 3px solid var(--gold-500);
+            outline-offset: 2px;
+        }
+
+        .opcoes.erro .opcao {
+            border-color: rgba(192, 57, 43, .5);
+        }
+
+        .modal-alerta {
+            display: none;
+            align-items: flex-start;
+            gap: .7rem;
+            background: #FDF3F2;
+            border: 1px solid rgba(192, 57, 43, .3);
+            border-left: 3px solid #C0392B;
+            color: #93281B;
+            border-radius: var(--radius-sm);
+            padding: .9rem 1.1rem;
+            font-size: .9rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .modal-alerta.visivel {
+            display: flex;
+            animation: tremor .4s var(--ease);
+        }
+
+        .modal-alerta i {
+            margin-top: .18rem;
+        }
+
+        @keyframes tremor {
+            0%, 100% { transform: translateX(0); }
+            25%      { transform: translateX(-5px); }
+            75%      { transform: translateX(5px); }
+        }
+
+        .modal-rodape {
+            padding: 1.25rem 1.75rem 1.6rem;
+            border-top: 1px solid var(--mist-200);
+            background: var(--mist-50);
+            flex: none;
+        }
+
+        .modal-rodape .aviso-privacidade {
+            font-size: .78rem;
+            color: var(--ink-soft);
+            text-align: center;
+            margin-top: .85rem;
+        }
+
+        .modal-rodape .aviso-privacidade a {
+            color: var(--gold-700);
+            text-decoration: underline;
+        }
+
+        @media (max-width: 520px) {
+            .modal-fundo { padding: .5rem; align-items: flex-end; }
+            .modal { max-height: calc(100dvh - 1rem); border-radius: 20px; }
+            .modal-topo { padding: 1.6rem 1.25rem 1.4rem; }
+            .modal-topo h2 { font-size: 1.4rem; }
+            .modal-corpo { padding: 1.25rem; }
+            .modal-rodape { padding: 1rem 1.25rem 1.25rem; }
+            .secao { padding: 3.75rem 0; }
+        }
+
+        /* =========================================================
+           20. MOVIMENTO REDUZIDO
+           ========================================================= */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: .001ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .001ms !important;
+                scroll-behavior: auto !important;
+            }
+
+            .reveal { opacity: 1; transform: none; }
+        }
+    </style>
+</head>
+
+<body>
+
+<a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+<!-- =========================================================
+     CABEÇALHO
+     ========================================================= -->
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="#/home" class="brand" aria-label="Camilla Maciel — Estética Avançada, ir para a home">
+            <span class="brand-mark" aria-hidden="true">CM</span>
+            <span class="brand-text">
+                <strong>Camilla Maciel</strong>
+                <small>Estética Avançada</small>
+            </span>
+        </a>
+
+        <nav class="site-nav" id="menu-principal" aria-label="Menu principal">
+            <a href="#/home" data-nav="home">Home</a>
+            <a href="#/sobre" data-nav="sobre">Sobre</a>
+            <a href="#/procedimentos" data-nav="procedimentos">Procedimentos</a>
+            <a href="#/conteudos" data-nav="conteudos">Conteúdos</a>
+            <a href="#/faq" data-nav="faq">FAQ</a>
+            <a href="#/contato" data-nav="contato">Contato</a>
+            <button type="button" class="btn btn-primary btn-sm nav-cta js-abrir-modal">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Agendar avaliação
+            </button>
+        </nav>
+
+        <button type="button" class="nav-toggle" id="botao-menu" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+    </div>
+</header>
+
+<main id="conteudo">
+
+    <!-- =====================================================
+         PÁGINA: HOME
+         ===================================================== -->
+    <section class="pagina" id="pagina-home" data-titulo="Camilla Maciel | Harmonização e Preenchimento Labial">
+
+        <div class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div>
+                        <span class="eyebrow eyebrow-light">Estética Avançada</span>
+                        <h1>Realce o que <em>já é seu</em>.</h1>
+                        <p class="lead lead-light">
+                            Harmonização facial e corporal, preenchimento labial e acompanhamento
+                            para emagrecimento, com avaliação individual e resultado que respeita
+                            os seus traços.
+                        </p>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-lg js-abrir-modal">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Agendar avaliação
+                            </button>
+                            <a href="#/procedimentos" class="btn btn-outline-light btn-lg">Ver procedimentos</a>
+                        </div>
+                        <p class="hero-locais">
+                            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            Duque de Caxias (Vilar dos Teles) e São João de Meriti – RJ
+                        </p>
+                    </div>
+
+                    <div class="emblema" aria-hidden="true">
+                        <svg viewBox="0 0 300 300" role="presentation" focusable="false">
+                            <defs>
+                                <linearGradient id="gradOuro" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#8C6B2F" />
+                                    <stop offset="28%" stop-color="#E7CE8F" />
+                                    <stop offset="52%" stop-color="#C9A24E" />
+                                    <stop offset="76%" stop-color="#F5E9C8" />
+                                    <stop offset="100%" stop-color="#9C7734" />
+                                </linearGradient>
+                                <path id="arcoSuperior" d="M 38,150 A 112,112 0 0 1 262,150" />
+                                <path id="arcoInferior" d="M 26,150 A 124,124 0 0 0 274,150" />
+                            </defs>
+                            <circle cx="150" cy="150" r="132" fill="none" stroke="url(#gradOuro)" stroke-width="1" opacity=".45" />
+                            <circle cx="150" cy="150" r="96" fill="none" stroke="url(#gradOuro)" stroke-width="5" />
+                            <text class="emblema-arco">
+                                <textPath href="#arcoSuperior" startOffset="50%" text-anchor="middle">ESTÉTICA AVANÇADA</textPath>
+                            </text>
+                            <text class="emblema-arco">
+                                <textPath href="#arcoInferior" startOffset="50%" text-anchor="middle">ESTÉTICA AVANÇADA</textPath>
+                            </text>
+                            <text x="150" y="152" class="emblema-monograma" text-anchor="middle" dominant-baseline="central">CM</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pilares -->
+        <section class="secao secao-compacta">
+            <div class="container">
+                <div class="pilares reveal">
+                    <div class="pilar">
+                        <i class="fa-solid fa-user-check" aria-hidden="true"></i>
+                        <h3>Avaliação individual</h3>
+                        <p>Cada rosto e cada corpo tem uma proposta diferente. Nada de protocolo pronto.</p>
+                    </div>
+                    <div class="pilar">
+                        <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>
+                        <h3>Segurança em primeiro lugar</h3>
+                        <p>Materiais, ambiente e técnica escolhidos com critério em todo atendimento.</p>
+                    </div>
+                    <div class="pilar">
+                        <i class="fa-solid fa-gem" aria-hidden="true"></i>
+                        <h3>Resultado natural</h3>
+                        <p>O objetivo é você continuar parecendo você — só que mais harmônica.</p>
+                    </div>
+                    <div class="pilar">
+                        <i class="fa-solid fa-comments" aria-hidden="true"></i>
+                        <h3>Acompanhamento</h3>
+                        <p>Orientação antes, durante e depois, com retorno para acompanhar a evolução.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Procedimentos -->
+        <section class="secao secao-clara">
+            <div class="container">
+                <div class="text-center reveal">
+                    <span class="eyebrow">Procedimentos</span>
+                    <h2 class="section-title">O que você pode <em>tratar</em> aqui</h2>
+                    <p class="lead">
+                        Escolha o procedimento para entender como funciona, para quem costuma ser
+                        indicado e o que esperar da avaliação.
+                    </p>
+                    <hr class="filete filete-centro" />
+                </div>
+
+                <div class="grid-procedimentos reveal">
+                    <article class="card-proc">
+                        <div class="card-proc-icone"><i class="fa-solid fa-kiss-wink-heart" aria-hidden="true"></i></div>
+                        <h3>Preenchimento Labial</h3>
+                        <p>Volume, contorno e simetria dos lábios de acordo com a proporção do seu rosto.</p>
+                        <a href="#/preenchimento-labial" class="link-seta">Ver detalhes <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="card-proc">
+                        <div class="card-proc-icone"><i class="fa-solid fa-face-smile" aria-hidden="true"></i></div>
+                        <h3>Harmonização Facial</h3>
+                        <p>Um conjunto de procedimentos combinados para equilibrar os traços do rosto.</p>
+                        <a href="#/harmonizacao-facial" class="link-seta">Ver detalhes <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="card-proc">
+                        <div class="card-proc-icone"><i class="fa-solid fa-person-rays" aria-hidden="true"></i></div>
+                        <h3>Harmonização Corporal</h3>
+                        <p>Trabalho de contorno e proporção corporal conduzido a partir da sua avaliação.</p>
+                        <a href="#/harmonizacao-corporal" class="link-seta">Ver detalhes <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="card-proc">
+                        <div class="card-proc-icone"><i class="fa-solid fa-weight-scale" aria-hidden="true"></i></div>
+                        <h3>Emagrecimento</h3>
+                        <p>Acompanhamento para quem quer emagrecer com orientação e constância.</p>
+                        <a href="#/emagrecimento" class="link-seta">Ver detalhes <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Como funciona -->
+        <section class="secao secao-escura">
+            <div class="container">
+                <div class="text-center reveal">
+                    <span class="eyebrow eyebrow-light">Como funciona</span>
+                    <h2 class="section-title section-title-light">Do primeiro contato ao <em>seu plano</em></h2>
+                    <p class="lead lead-light">Três etapas, na ordem em que acontecem.</p>
+                </div>
+
+                <div class="etapas reveal">
+                    <div class="etapa">
+                        <h3>Você fala comigo</h3>
+                        <p>Clique em “Agendar avaliação”, conte seu nome e o que quer tratar. A conversa continua no WhatsApp.</p>
+                    </div>
+                    <div class="etapa">
+                        <h3>Avaliação presencial</h3>
+                        <p>Analiso seu rosto ou corpo, escuto o que te incomoda e explico o que é possível — e o que não é.</p>
+                    </div>
+                    <div class="etapa">
+                        <h3>Plano de tratamento</h3>
+                        <p>Você recebe a proposta com procedimentos indicados, número de sessões e cuidados necessários.</p>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <div class="btn-group">
+                        <button type="button" class="btn btn-primary btn-lg js-abrir-modal">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Agendar avaliação
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre resumido -->
+        <section class="secao">
+            <div class="container">
+                <div class="duas-colunas">
+                    <div class="reveal">
+                        <div class="moldura-foto">
+                            <span>
+                                <i class="fa-solid fa-image" aria-hidden="true"></i>
+                                Foto da Camilla<br /><span class="preencher">[PREENCHER]</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="bloco-texto reveal">
+                        <span class="eyebrow">Quem te atende</span>
+                        <h2 class="section-title">Camilla <em>Maciel</em></h2>
+                        <p>
+                            <span class="preencher">[PREENCHER]</span> — texto de apresentação da profissional:
+                            formação, tempo de atuação e áreas de especialização.
+                        </p>
+                        <p class="citacao">
+                            “<span class="preencher">[PREENCHER]</span>”
+                        </p>
+                        <a href="#/sobre" class="btn btn-outline">Conhecer a trajetória</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chamada final -->
+        <section class="chamada-final">
+            <div class="container">
+                <span class="eyebrow eyebrow-light">Agende</span>
+                <h2>Vamos conversar sobre <em>o seu caso</em>?</h2>
+                <p>Você escolhe os tratamentos que quer conhecer e eu já recebo tudo organizado no WhatsApp.</p>
+                <div class="btn-group">
+                    <button type="button" class="btn btn-primary btn-lg js-abrir-modal">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Falar pelo WhatsApp
+                    </button>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- =====================================================
+         PÁGINA: SOBRE
+         ===================================================== -->
+    <section class="pagina" id="pagina-sobre" data-titulo="Sobre | Camilla Maciel">
+        <div class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Você está em">
+                    <a href="#/home">Home</a> <span>/</span> <span>Sobre</span>
+                </nav>
+                <span class="eyebrow eyebrow-light">Sobre</span>
+                <h1>Quem cuida de <em>você</em></h1>
+                <p>Conheça a profissional, a formação e o jeito de atender.</p>
+            </div>
+        </div>
+
+        <section class="secao">
+            <div class="container">
+                <div class="duas-colunas">
+                    <div class="reveal">
+                        <div class="moldura-foto">
+                            <span>
+                                <i class="fa-solid fa-image" aria-hidden="true"></i>
+                                Foto da Camilla no consultório<br /><span class="preencher">[PREENCHER]</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="bloco-texto reveal">
+                        <span class="eyebrow">Trajetória</span>
+                        <h2 class="section-title">Camilla <em>Maciel</em></h2>
+                        <p><span class="preencher">[PREENCHER]</span> — apresentação em primeira pessoa: quem é, quando começou na estética e o que te motivou.</p>
+
+                        <h3>Formação e registro profissional</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — graduação, conselho e número de registro profissional.</p>
+
+                        <h3>Cursos e especializações</h3>
+                        <ul class="lista-check">
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span class="preencher">[PREENCHER]</span></li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span class="preencher">[PREENCHER]</span></li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span class="preencher">[PREENCHER]</span></li>
+                        </ul>
+
+                        <h3>Como eu atendo</h3>
+                        <p>
+                            Atendimento individual, com tempo para entender o que te incomoda antes de
+                            propor qualquer coisa. Nem sempre o procedimento que a pessoa pede é o
+                            indicado — e isso é dito com clareza na avaliação.
+                        </p>
+
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary js-abrir-modal">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Agendar avaliação
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao secao-clara">
+            <div class="container">
+                <div class="text-center reveal">
+                    <span class="eyebrow">Onde atendo</span>
+                    <h2 class="section-title">Unidades de <em>atendimento</em></h2>
+                    <hr class="filete filete-centro" />
+                </div>
+                <div class="grid-contato reveal">
+                    <div class="card-contato">
+                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                        <h3>Duque de Caxias</h3>
+                        <p>Vilar dos Teles<br /><span class="preencher">[PREENCHER]</span> — endereço completo</p>
+                    </div>
+                    <div class="card-contato">
+                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                        <h3>São João de Meriti</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — endereço completo</p>
+                    </div>
+                    <div class="card-contato">
+                        <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                        <h3>Horários</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — dias e horários de atendimento</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="chamada-final">
+            <div class="container">
+                <h2>Ficou com alguma <em>dúvida</em>?</h2>
+                <p>Me manda uma mensagem contando o que você quer tratar.</p>
+                <div class="btn-group">
+                    <button type="button" class="btn btn-primary btn-lg js-abrir-modal">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Falar pelo WhatsApp
+                    </button>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- =====================================================
+         PÁGINA: PROCEDIMENTOS
+         ===================================================== -->
+    <section class="pagina" id="pagina-procedimentos" data-titulo="Procedimentos | Camilla Maciel">
+        <div class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Você está em">
+                    <a href="#/home">Home</a> <span>/</span> <span>Procedimentos</span>
+                </nav>
+                <span class="eyebrow eyebrow-light">Procedimentos</span>
+                <h1>Tratamentos <em>disponíveis</em></h1>
+                <p>Entenda cada procedimento antes de decidir. A indicação final sempre vem da avaliação presencial.</p>
+            </div>
+        </div>
+
+        <section class="secao">
+            <div class="container">
+                <div class="grid-procedimentos reveal" style="margin-top:0">
+                    <article class="card-proc">
+                        <div class="card-proc-icone"><i class="fa-solid fa-kiss-wink-heart" aria-hidden="true"></i></div>
+                        <h3>Preenchimento Labial</h3>
+                        <p>Volume, contorno e simetria dos lábios de acordo com a proporção do seu rosto.</p>
+                        <a href="#/preenchimento-labial" class="link-seta">Ver detalhes <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="card-proc">
+                        <div class="card-proc-icone"><i class="fa-solid fa-face-smile" aria-hidden="true"></i></div>
+                        <h3>Harmonização Facial</h3>
+                        <p>Conjunto de procedimentos combinados para equilibrar os traços do rosto.</p>
+                        <a href="#/harmonizacao-facial" class="link-seta">Ver detalhes <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="card-proc">
+                        <div class="card-proc-icone"><i class="fa-solid fa-person-rays" aria-hidden="true"></i></div>
+                        <h3>Harmonização Corporal</h3>
+                        <p>Trabalho de contorno e proporção corporal conduzido a partir da sua avaliação.</p>
+                        <a href="#/harmonizacao-corporal" class="link-seta">Ver detalhes <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="card-proc">
+                        <div class="card-proc-icone"><i class="fa-solid fa-weight-scale" aria-hidden="true"></i></div>
+                        <h3>Emagrecimento</h3>
+                        <p>Acompanhamento para quem quer emagrecer com orientação e constância.</p>
+                        <a href="#/emagrecimento" class="link-seta">Ver detalhes <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+                </div>
+
+                <div class="aviso reveal">
+                    <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                    <span>
+                        Os resultados variam de pessoa para pessoa. Nenhum procedimento é indicado
+                        sem avaliação presencial, e nem todo tratamento serve para todo mundo.
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <section class="chamada-final">
+            <div class="container">
+                <h2>Não sabe qual é o <em>seu caso</em>?</h2>
+                <p>Tudo bem. Marque a opção “Ainda não sei” e a gente descobre junto na avaliação.</p>
+                <div class="btn-group">
+                    <button type="button" class="btn btn-primary btn-lg js-abrir-modal">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Agendar avaliação
+                    </button>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- =====================================================
+         PÁGINA: PREENCHIMENTO LABIAL
+         ===================================================== -->
+    <section class="pagina" id="pagina-preenchimento-labial" data-titulo="Preenchimento Labial | Camilla Maciel">
+        <div class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Você está em">
+                    <a href="#/home">Home</a> <span>/</span>
+                    <a href="#/procedimentos">Procedimentos</a> <span>/</span>
+                    <span>Preenchimento Labial</span>
+                </nav>
+                <span class="eyebrow eyebrow-light">Procedimento</span>
+                <h1>Preenchimento <em>Labial</em></h1>
+                <p>Volume, contorno e simetria dos lábios respeitando a proporção do seu rosto.</p>
+            </div>
+        </div>
+
+        <section class="secao">
+            <div class="container">
+                <div class="duas-colunas">
+                    <div class="bloco-texto reveal">
+                        <h2 class="section-title">O que é</h2>
+                        <p>
+                            O preenchimento labial é um procedimento estético que usa um produto
+                            aplicado nos lábios para trabalhar volume, contorno, hidratação e
+                            simetria. A quantidade e os pontos de aplicação mudam de acordo com o
+                            formato do rosto e com o que a pessoa procura.
+                        </p>
+
+                        <h3>Para quem costuma ser indicado</h3>
+                        <ul class="lista-check">
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Quem quer mais definição no contorno labial</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Quem tem assimetria entre o lábio superior e o inferior</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Quem quer um ganho leve de volume, sem exagero</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Quem sente os lábios ressecados ou com aspecto “fino”</li>
+                        </ul>
+
+                        <h3>Produto e técnica utilizados</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — qual produto/marca é utilizado e qual técnica de aplicação.</p>
+
+                        <h3>Duração do procedimento e do resultado</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — tempo de sessão e duração média do resultado.</p>
+
+                        <h3>Cuidados antes e depois</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — orientações pré e pós-procedimento.</p>
+
+                        <h3>Contraindicações</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — situações em que o procedimento não é indicado.</p>
+
+                        <div class="aviso">
+                            <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                            <span>Os resultados variam de pessoa para pessoa e dependem de avaliação presencial.</span>
+                        </div>
+
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-lg js-abrir-modal" data-tratamento="Preenchimento Labial">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Agendar avaliação
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="reveal">
+                        <div class="moldura-foto">
+                            <span>
+                                <i class="fa-solid fa-image" aria-hidden="true"></i>
+                                Foto do procedimento<br /><span class="preencher">[PREENCHER]</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- =====================================================
+         PÁGINA: HARMONIZAÇÃO FACIAL
+         ===================================================== -->
+    <section class="pagina" id="pagina-harmonizacao-facial" data-titulo="Harmonização Facial | Camilla Maciel">
+        <div class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Você está em">
+                    <a href="#/home">Home</a> <span>/</span>
+                    <a href="#/procedimentos">Procedimentos</a> <span>/</span>
+                    <span>Harmonização Facial</span>
+                </nav>
+                <span class="eyebrow eyebrow-light">Procedimento</span>
+                <h1>Harmonização <em>Facial</em></h1>
+                <p>Um plano combinado de procedimentos para equilibrar os traços do rosto.</p>
+            </div>
+        </div>
+
+        <section class="secao">
+            <div class="container">
+                <div class="duas-colunas">
+                    <div class="bloco-texto reveal">
+                        <h2 class="section-title">O que é</h2>
+                        <p>
+                            Harmonização facial não é um procedimento único: é a combinação de
+                            técnicas escolhidas caso a caso para equilibrar proporções do rosto.
+                            O plano é montado na avaliação, a partir do que incomoda a pessoa e do
+                            que é possível fazer com segurança.
+                        </p>
+
+                        <h3>Para quem costuma ser indicado</h3>
+                        <ul class="lista-check">
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Quem sente o rosto desproporcional em algum ponto</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Quem quer mais definição de contorno facial</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Quem busca um resultado natural, sem mudar a identidade</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Quem quer entender quais áreas realmente precisam de tratamento</li>
+                        </ul>
+
+                        <h3>Procedimentos que podem compor o plano</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — lista das técnicas oferecidas dentro da harmonização facial.</p>
+
+                        <h3>Duração do procedimento e do resultado</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — número de sessões, intervalo e duração média.</p>
+
+                        <h3>Cuidados antes e depois</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — orientações pré e pós-procedimento.</p>
+
+                        <h3>Contraindicações</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — situações em que o procedimento não é indicado.</p>
+
+                        <div class="aviso">
+                            <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                            <span>Os resultados variam de pessoa para pessoa e dependem de avaliação presencial.</span>
+                        </div>
+
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-lg js-abrir-modal" data-tratamento="Harmonização Facial">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Agendar avaliação
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="reveal">
+                        <div class="moldura-foto">
+                            <span>
+                                <i class="fa-solid fa-image" aria-hidden="true"></i>
+                                Foto do procedimento<br /><span class="preencher">[PREENCHER]</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- =====================================================
+         PÁGINA: HARMONIZAÇÃO CORPORAL
+         ===================================================== -->
+    <section class="pagina" id="pagina-harmonizacao-corporal" data-titulo="Harmonização Corporal | Camilla Maciel">
+        <div class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Você está em">
+                    <a href="#/home">Home</a> <span>/</span>
+                    <a href="#/procedimentos">Procedimentos</a> <span>/</span>
+                    <span>Harmonização Corporal</span>
+                </nav>
+                <span class="eyebrow eyebrow-light">Procedimento</span>
+                <h1>Harmonização <em>Corporal</em></h1>
+                <p>Contorno e proporção do corpo trabalhados a partir de um plano individual.</p>
+            </div>
+        </div>
+
+        <section class="secao">
+            <div class="container">
+                <div class="duas-colunas">
+                    <div class="bloco-texto reveal">
+                        <h2 class="section-title">O que é</h2>
+                        <p>
+                            A harmonização corporal reúne procedimentos voltados para contorno,
+                            proporção e qualidade da pele em áreas específicas do corpo. Como no
+                            rosto, o plano é definido na avaliação, considerando a região a tratar
+                            e o objetivo de cada pessoa.
+                        </p>
+
+                        <h3>Para quem costuma ser indicado</h3>
+                        <ul class="lista-check">
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Quem quer trabalhar o contorno de uma região específica</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Quem busca mais proporção entre as áreas do corpo</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Quem já emagreceu e quer tratar o resultado final</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Quem quer entender o que é possível fazer sem cirurgia</li>
+                        </ul>
+
+                        <h3>Áreas atendidas</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — regiões do corpo tratadas.</p>
+
+                        <h3>Procedimentos que podem compor o plano</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — técnicas oferecidas na harmonização corporal.</p>
+
+                        <h3>Duração do procedimento e do resultado</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — número de sessões, intervalo e duração média.</p>
+
+                        <h3>Cuidados antes e depois</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — orientações pré e pós-procedimento.</p>
+
+                        <h3>Contraindicações</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — situações em que o procedimento não é indicado.</p>
+
+                        <div class="aviso">
+                            <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                            <span>Os resultados variam de pessoa para pessoa e dependem de avaliação presencial.</span>
+                        </div>
+
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-lg js-abrir-modal" data-tratamento="Harmonização Corporal">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Agendar avaliação
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="reveal">
+                        <div class="moldura-foto">
+                            <span>
+                                <i class="fa-solid fa-image" aria-hidden="true"></i>
+                                Foto do procedimento<br /><span class="preencher">[PREENCHER]</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- =====================================================
+         PÁGINA: EMAGRECIMENTO
+         ===================================================== -->
+    <section class="pagina" id="pagina-emagrecimento" data-titulo="Emagrecimento | Camilla Maciel">
+        <div class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Você está em">
+                    <a href="#/home">Home</a> <span>/</span>
+                    <a href="#/procedimentos">Procedimentos</a> <span>/</span>
+                    <span>Emagrecimento</span>
+                </nav>
+                <span class="eyebrow eyebrow-light">Acompanhamento</span>
+                <h1><em>Emagrecimento</em> com acompanhamento</h1>
+                <p>Um processo com orientação, metas realistas e retorno periódico.</p>
+            </div>
+        </div>
+
+        <section class="secao">
+            <div class="container">
+                <div class="duas-colunas">
+                    <div class="bloco-texto reveal">
+                        <h2 class="section-title">Como funciona</h2>
+                        <p>
+                            O acompanhamento para emagrecimento parte de uma avaliação inicial e
+                            segue com retornos periódicos para acompanhar a evolução e ajustar o
+                            que for necessário ao longo do caminho.
+                        </p>
+
+                        <h3>O que está incluído</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — descreva o que o acompanhamento inclui (avaliação, retornos, orientações).</p>
+
+                        <h3>Formato e duração</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — presencial ou online, frequência e duração do acompanhamento.</p>
+
+                        <h3>Contraindicações e encaminhamentos</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — quando é necessário encaminhamento a outro profissional.</p>
+
+                        <div class="aviso">
+                            <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                            <span>
+                                Este acompanhamento não substitui consulta médica nem tratamento
+                                nutricional individualizado. Os resultados variam de pessoa para pessoa.
+                            </span>
+                        </div>
+
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-primary btn-lg js-abrir-modal" data-tratamento="Emagrecimento">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Agendar avaliação
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="reveal">
+                        <div class="moldura-foto">
+                            <span>
+                                <i class="fa-solid fa-image" aria-hidden="true"></i>
+                                Foto do acompanhamento<br /><span class="preencher">[PREENCHER]</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- =====================================================
+         PÁGINA: CONTEÚDOS
+         ===================================================== -->
+    <section class="pagina" id="pagina-conteudos" data-titulo="Conteúdos | Camilla Maciel">
+        <div class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Você está em">
+                    <a href="#/home">Home</a> <span>/</span> <span>Conteúdos</span>
+                </nav>
+                <span class="eyebrow eyebrow-light">Conteúdos</span>
+                <h1>Informação antes da <em>decisão</em></h1>
+                <p>Materiais para você entender os procedimentos com calma, sem pressa e sem promessa.</p>
+            </div>
+        </div>
+
+        <section class="secao">
+            <div class="container">
+                <div class="grid-conteudos reveal" style="margin-top:0">
+                    <article class="card-conteudo">
+                        <span class="tag">Preenchimento labial</span>
+                        <h3><span class="preencher">[PREENCHER]</span> — título do conteúdo</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — resumo em duas ou três linhas.</p>
+                    </article>
+
+                    <article class="card-conteudo">
+                        <span class="tag">Harmonização facial</span>
+                        <h3><span class="preencher">[PREENCHER]</span> — título do conteúdo</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — resumo em duas ou três linhas.</p>
+                    </article>
+
+                    <article class="card-conteudo">
+                        <span class="tag">Cuidados</span>
+                        <h3><span class="preencher">[PREENCHER]</span> — título do conteúdo</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — resumo em duas ou três linhas.</p>
+                    </article>
+                </div>
+
+                <div class="text-center" style="margin-top:3rem">
+                    <p class="lead">Acompanho o dia a dia dos atendimentos também pelo Instagram.</p>
+                    <div class="btn-group">
+                        <a href="[PREENCHER]" class="btn btn-outline btn-lg" target="_blank" rel="noopener">
+                            <i class="fa-brands fa-instagram" aria-hidden="true"></i> Seguir no Instagram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="chamada-final">
+            <div class="container">
+                <h2>Prefere tirar a dúvida <em>direto comigo</em>?</h2>
+                <p>Me conte o que você quer saber e eu respondo pessoalmente.</p>
+                <div class="btn-group">
+                    <button type="button" class="btn btn-primary btn-lg js-abrir-modal">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Falar pelo WhatsApp
+                    </button>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- =====================================================
+         PÁGINA: FAQ
+         ===================================================== -->
+    <section class="pagina" id="pagina-faq" data-titulo="Perguntas Frequentes | Camilla Maciel">
+        <div class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Você está em">
+                    <a href="#/home">Home</a> <span>/</span> <span>FAQ</span>
+                </nav>
+                <span class="eyebrow eyebrow-light">Perguntas frequentes</span>
+                <h1>Dúvidas <em>mais comuns</em></h1>
+                <p>Se a sua pergunta não estiver aqui, é só chamar no WhatsApp.</p>
+            </div>
+        </div>
+
+        <section class="secao">
+            <div class="container-slim">
+                <div class="faq">
+                    <div class="faq-item">
+                        <button type="button" class="faq-pergunta" aria-expanded="false">
+                            Como faço para agendar uma avaliação?
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-resposta">
+                            <div>
+                                Clique em qualquer botão “Agendar avaliação” do site. Vai abrir uma
+                                janelinha para você colocar seu nome e marcar os tratamentos que
+                                quer conhecer. Depois disso, o WhatsApp abre já com a mensagem pronta.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-pergunta" aria-expanded="false">
+                            Preciso saber qual procedimento eu quero?
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-resposta">
+                            <div>
+                                Não. Existe a opção “Ainda não sei / Gostaria de uma avaliação”.
+                                Muita gente chega assim e a definição acontece durante a avaliação.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-pergunta" aria-expanded="false">
+                            A avaliação é cobrada?
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-resposta">
+                            <div><span class="preencher">[PREENCHER]</span> — informe se a avaliação tem custo e como funciona.</div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-pergunta" aria-expanded="false">
+                            Quais são as formas de pagamento?
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-resposta">
+                            <div><span class="preencher">[PREENCHER]</span> — formas de pagamento e condições de parcelamento.</div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-pergunta" aria-expanded="false">
+                            Onde ficam os atendimentos?
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-resposta">
+                            <div>
+                                Em Duque de Caxias (Vilar dos Teles) e em São João de Meriti – RJ.
+                                Endereços completos: <span class="preencher">[PREENCHER]</span>.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-pergunta" aria-expanded="false">
+                            Qual é o horário de atendimento?
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-resposta">
+                            <div><span class="preencher">[PREENCHER]</span> — dias da semana e horários.</div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-pergunta" aria-expanded="false">
+                            O procedimento dói?
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-resposta">
+                            <div>
+                                A sensação varia de pessoa para pessoa e de procedimento para
+                                procedimento. Os recursos usados para conforto durante o
+                                atendimento são explicados na avaliação:
+                                <span class="preencher">[PREENCHER]</span>.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-pergunta" aria-expanded="false">
+                            Posso desmarcar ou remarcar?
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-resposta">
+                            <div><span class="preencher">[PREENCHER]</span> — política de remarcação e cancelamento.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center" style="margin-top:3rem">
+                    <div class="btn-group">
+                        <button type="button" class="btn btn-primary btn-lg js-abrir-modal">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Ainda tenho dúvidas
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- =====================================================
+         PÁGINA: CONTATO
+         ===================================================== -->
+    <section class="pagina" id="pagina-contato" data-titulo="Contato | Camilla Maciel">
+        <div class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Você está em">
+                    <a href="#/home">Home</a> <span>/</span> <span>Contato</span>
+                </nav>
+                <span class="eyebrow eyebrow-light">Contato</span>
+                <h1>Vamos <em>conversar</em></h1>
+                <p>O agendamento é feito pelo WhatsApp. Escolha os tratamentos e me mande a mensagem.</p>
+            </div>
+        </div>
+
+        <section class="secao">
+            <div class="container">
+                <div class="grid-contato reveal" style="margin-top:0">
+                    <div class="card-contato">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                        <h3>WhatsApp</h3>
+                        <p>(21) 99802-6128</p>
+                    </div>
+                    <div class="card-contato">
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        <h3>Instagram</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — @usuário</p>
+                    </div>
+                    <div class="card-contato">
+                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                        <h3>Atendimento</h3>
+                        <p>Duque de Caxias (Vilar dos Teles) e São João de Meriti – RJ</p>
+                    </div>
+                    <div class="card-contato">
+                        <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                        <h3>Horários</h3>
+                        <p><span class="preencher">[PREENCHER]</span> — dias e horários</p>
+                    </div>
+                </div>
+
+                <div class="text-center" style="margin-top:3.5rem">
+                    <h2 class="section-title">Prefere já começar <em>agora</em>?</h2>
+                    <p class="lead">Leva menos de um minuto: seu nome, os tratamentos e pronto.</p>
+                    <div class="btn-group">
+                        <button type="button" class="btn btn-primary btn-lg js-abrir-modal">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Agendar avaliação
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- =====================================================
+         PÁGINA: POLÍTICA DE PRIVACIDADE
+         ===================================================== -->
+    <section class="pagina" id="pagina-politica-privacidade" data-titulo="Política de Privacidade | Camilla Maciel">
+        <div class="cabecalho-pagina">
+            <div class="container">
+                <nav class="migalhas" aria-label="Você está em">
+                    <a href="#/home">Home</a> <span>/</span> <span>Política de Privacidade</span>
+                </nav>
+                <span class="eyebrow eyebrow-light">Legal</span>
+                <h1>Política de <em>Privacidade</em></h1>
+                <p>Última atualização: <span class="preencher">[PREENCHER]</span></p>
+            </div>
+        </div>
+
+        <section class="secao">
+            <div class="container-slim texto-legal">
+                <h2>1. Quem é responsável pelos seus dados</h2>
+                <p>
+                    Este site é mantido por Camilla Maciel — Estética Avançada, responsável pelo
+                    tratamento dos dados pessoais coletados aqui, nos termos da Lei Geral de
+                    Proteção de Dados (Lei nº 13.709/2018).
+                </p>
+                <p>Contato para assuntos de privacidade: <span class="preencher">[PREENCHER]</span> — e-mail responsável.</p>
+
+                <h2>2. Quais dados são coletados</h2>
+                <p>Ao usar o botão de agendamento deste site, você informa voluntariamente:</p>
+                <ul>
+                    <li>Seu nome;</li>
+                    <li>Os tratamentos de interesse que você marcar.</li>
+                </ul>
+                <p>
+                    Esses dados não são armazenados neste site nem enviados para nenhum servidor.
+                    Eles são usados apenas para montar a mensagem que abre no seu WhatsApp — o
+                    envio depende exclusivamente de você.
+                </p>
+
+                <h2>3. Para que os dados são usados</h2>
+                <ul>
+                    <li>Iniciar o atendimento e responder à sua solicitação;</li>
+                    <li>Agendar avaliações e retornos;</li>
+                    <li>Prestar orientações sobre os procedimentos solicitados.</li>
+                </ul>
+
+                <h2>4. Compartilhamento</h2>
+                <p>
+                    Seus dados não são vendidos nem cedidos a terceiros para fins comerciais. A
+                    conversa acontece dentro do WhatsApp, aplicativo de terceiro que possui
+                    política de privacidade própria, à qual você também está sujeito ao utilizá-lo.
+                </p>
+
+                <h2>5. Cookies e tecnologias de terceiros</h2>
+                <p>
+                    Este site carrega fontes e ícones a partir de serviços externos (Google Fonts e
+                    Font Awesome), que podem registrar dados técnicos de acesso, como endereço IP
+                    e tipo de navegador.
+                </p>
+                <p>Outras ferramentas de análise ou anúncios em uso: <span class="preencher">[PREENCHER]</span>.</p>
+
+                <h2>6. Por quanto tempo os dados são guardados</h2>
+                <p>
+                    As mensagens trocadas pelo WhatsApp e os dados de atendimento são mantidos pelo
+                    tempo necessário à prestação do serviço e ao cumprimento de obrigações legais.
+                    Prazo praticado: <span class="preencher">[PREENCHER]</span>.
+                </p>
+
+                <h2>7. Seus direitos</h2>
+                <p>Você pode, a qualquer momento, solicitar:</p>
+                <ul>
+                    <li>Confirmação da existência de tratamento dos seus dados;</li>
+                    <li>Acesso aos dados;</li>
+                    <li>Correção de dados incompletos ou desatualizados;</li>
+                    <li>Anonimização, bloqueio ou eliminação de dados desnecessários;</li>
+                    <li>Revogação do consentimento.</li>
+                </ul>
+                <p>Para exercer esses direitos, entre em contato pelo e-mail informado no item 1.</p>
+
+                <h2>8. Segurança</h2>
+                <p>
+                    São adotadas medidas razoáveis para proteger as informações recebidas contra
+                    acesso não autorizado. Nenhum meio de transmissão pela internet, porém, é
+                    totalmente livre de riscos.
+                </p>
+
+                <h2>9. Alterações desta política</h2>
+                <p>
+                    Esta política pode ser atualizada a qualquer momento. A data da última
+                    atualização fica sempre indicada no topo desta página.
+                </p>
+
+                <div class="aviso">
+                    <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                    <span>
+                        Este texto é um modelo de base. Recomenda-se revisão por profissional
+                        jurídico antes da publicação definitiva.
+                    </span>
+                </div>
+            </div>
+        </section>
+    </section>
+
+</main>
+
+<!-- =========================================================
+     RODAPÉ
+     ========================================================= -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-sobre">
+                <a href="#/home" class="brand">
+                    <span class="brand-mark" aria-hidden="true">CM</span>
+                    <span class="brand-text">
+                        <strong>Camilla Maciel</strong>
+                        <small>Estética Avançada</small>
+                    </span>
+                </a>
+                <p>
+                    Harmonização facial e corporal, preenchimento labial e acompanhamento para
+                    emagrecimento em Duque de Caxias e São João de Meriti – RJ.
+                </p>
+                <div class="redes">
+                    <a href="[PREENCHER]" target="_blank" rel="noopener" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                    </a>
+                    <button type="button" class="js-abrir-modal" aria-label="Falar pelo WhatsApp">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div>
+                <h4>Navegação</h4>
+                <div class="footer-links">
+                    <a href="#/home">Home</a>
+                    <a href="#/sobre">Sobre</a>
+                    <a href="#/procedimentos">Procedimentos</a>
+                    <a href="#/conteudos">Conteúdos</a>
+                    <a href="#/faq">FAQ</a>
+                    <a href="#/contato">Contato</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Procedimentos</h4>
+                <div class="footer-links">
+                    <a href="#/preenchimento-labial">Preenchimento Labial</a>
+                    <a href="#/harmonizacao-facial">Harmonização Facial</a>
+                    <a href="#/harmonizacao-corporal">Harmonização Corporal</a>
+                    <a href="#/emagrecimento">Emagrecimento</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Contato</h4>
+                <ul class="footer-contato">
+                    <li><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> (21) 99802-6128</li>
+                    <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Duque de Caxias (Vilar dos Teles) e São João de Meriti – RJ</li>
+                    <li><i class="fa-regular fa-clock" aria-hidden="true"></i> <span class="preencher">[PREENCHER]</span></li>
+                </ul>
+                <button type="button" class="btn btn-primary btn-sm js-abrir-modal" style="margin-top:.5rem">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Agendar avaliação
+                </button>
+            </div>
+        </div>
+
+        <div class="footer-base">
+            <span>© <span id="ano-atual">2026</span> Camilla Maciel — Estética Avançada. Todos os direitos reservados.</span>
+            <a href="#/politica-privacidade">Política de Privacidade</a>
+        </div>
+    </div>
+</footer>
+
+<!-- =========================================================
+     BOTÃO FLUTUANTE — abre o mesmo modal
+     ========================================================= -->
+<button type="button" class="whatsapp-flutuante js-abrir-modal" aria-label="Agendar avaliação pelo WhatsApp">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+</button>
+
+<!-- =========================================================
+     MODAL INTELIGENTE DE AGENDAMENTO
+     ========================================================= -->
+<div class="modal-fundo" id="modal-agendamento" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" aria-hidden="true">
+    <div class="modal">
+        <div class="modal-topo">
+            <button type="button" class="modal-fechar" id="fechar-modal" aria-label="Fechar">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <h2 id="modal-titulo">Vamos <em>começar</em>?</h2>
+            <p>Preencha seus dados e nos conte qual tratamento você deseja conhecer.</p>
+        </div>
+
+        <div class="modal-corpo">
+            <div class="modal-alerta" id="modal-alerta" role="alert">
+                <i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i>
+                <span id="modal-alerta-texto"></span>
+            </div>
+
+            <div class="campo">
+                <label class="rotulo" for="campo-nome">Nome</label>
+                <input type="text" id="campo-nome" name="nome" placeholder="Digite seu nome"
+                       autocomplete="name" enterkeyhint="done" />
+            </div>
+
+            <div class="campo" style="margin-bottom:0">
+                <span class="rotulo" style="display:block" id="rotulo-tratamentos">Tratamentos de interesse</span>
+                <div class="opcoes" id="grupo-tratamentos" role="group" aria-labelledby="rotulo-tratamentos">
+                    <label class="opcao">
+                        <input type="checkbox" name="tratamento" value="Preenchimento Labial" />
+                        <span class="marca" aria-hidden="true"></span>
+                        <span>Preenchimento Labial</span>
+                    </label>
+                    <label class="opcao">
+                        <input type="checkbox" name="tratamento" value="Harmonização Facial" />
+                        <span class="marca" aria-hidden="true"></span>
+                        <span>Harmonização Facial</span>
+                    </label>
+                    <label class="opcao">
+                        <input type="checkbox" name="tratamento" value="Harmonização Corporal" />
+                        <span class="marca" aria-hidden="true"></span>
+                        <span>Harmonização Corporal</span>
+                    </label>
+                    <label class="opcao">
+                        <input type="checkbox" name="tratamento" value="Emagrecimento" />
+                        <span class="marca" aria-hidden="true"></span>
+                        <span>Emagrecimento</span>
+                    </label>
+                    <label class="opcao">
+                        <input type="checkbox" name="tratamento" value="Outro" data-mensagem="outro tratamento" />
+                        <span class="marca" aria-hidden="true"></span>
+                        <span>Outro</span>
+                    </label>
+                    <label class="opcao">
+                        <input type="checkbox" name="tratamento" value="Ainda não sei / Gostaria de uma avaliação" data-avaliacao="true" />
+                        <span class="marca" aria-hidden="true"></span>
+                        <span>Ainda não sei / Gostaria de uma avaliação</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal-rodape">
+            <button type="button" class="btn btn-whatsapp btn-block btn-lg" id="botao-continuar">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Continuar para o WhatsApp
+            </button>
+            <p class="aviso-privacidade">
+                Seus dados não são armazenados. <a href="#/politica-privacidade" id="link-politica">Política de Privacidade</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<script>
+/* =========================================================
+   CONFIGURAÇÃO
+   ========================================================= */
+const whatsappNumber = "5521998026128";
+
+/* =========================================================
+   1. NAVEGAÇÃO ENTRE PÁGINAS (sem recarregar o site)
+   Cada página é uma <section class="pagina"> com id "pagina-slug".
+   O endereço usa #/slug — ex.: #/sobre
+   ========================================================= */
+const paginas = document.querySelectorAll(".pagina");
+const linksNav = document.querySelectorAll("[data-nav]");
+const menu = document.getElementById("menu-principal");
+const botaoMenu = document.getElementById("botao-menu");
+
+/* Slugs que existem no site. O primeiro é o padrão. */
+const slugsValidos = [
+    "home",
+    "sobre",
+    "procedimentos",
+    "preenchimento-labial",
+    "harmonizacao-facial",
+    "harmonizacao-corporal",
+    "emagrecimento",
+    "conteudos",
+    "faq",
+    "contato",
+    "politica-privacidade"
+];
+
+/* Quais itens do menu ficam destacados em cada página */
+const menuPorPagina = {
+    "preenchimento-labial": "procedimentos",
+    "harmonizacao-facial": "procedimentos",
+    "harmonizacao-corporal": "procedimentos",
+    "emagrecimento": "procedimentos"
+};
+
+function slugAtual() {
+    const bruto = window.location.hash.replace("#/", "").replace("#", "").trim();
+    return slugsValidos.includes(bruto) ? bruto : "home";
+}
+
+function mostrarPagina(slug, rolarParaTopo) {
+    paginas.forEach(function (pagina) {
+        pagina.classList.remove("ativa");
+    });
+
+    const alvo = document.getElementById("pagina-" + slug);
+    if (!alvo) return;
+
+    alvo.classList.add("ativa");
+
+    if (alvo.dataset.titulo) {
+        document.title = alvo.dataset.titulo;
+    }
+
+    /* Destaque do menu */
+    const destacar = menuPorPagina[slug] || slug;
+    linksNav.forEach(function (link) {
+        link.classList.toggle("ativo", link.dataset.nav === destacar);
+    });
+
+    /* Fecha o menu do celular ao trocar de página */
+    fecharMenu();
+
+    /* Reinicia as animações de entrada da página nova */
+    prepararReveal(alvo);
+
+    if (rolarParaTopo !== false) {
+        window.scrollTo({ top: 0, behavior: "auto" });
+    }
+}
+
+window.addEventListener("hashchange", function () {
+    mostrarPagina(slugAtual());
+});
+
+/* =========================================================
+   2. MENU DO CELULAR
+   ========================================================= */
+function abrirMenu() {
+    menu.classList.add("aberto");
+    botaoMenu.setAttribute("aria-expanded", "true");
+    botaoMenu.setAttribute("aria-label", "Fechar menu");
+    botaoMenu.innerHTML = '<i class="fa-solid fa-xmark" aria-hidden="true"></i>';
+}
+
+function fecharMenu() {
+    menu.classList.remove("aberto");
+    botaoMenu.setAttribute("aria-expanded", "false");
+    botaoMenu.setAttribute("aria-label", "Abrir menu");
+    botaoMenu.innerHTML = '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+}
+
+botaoMenu.addEventListener("click", function () {
+    if (menu.classList.contains("aberto")) {
+        fecharMenu();
+    } else {
+        abrirMenu();
+    }
+});
+
+/* =========================================================
+   3. ANIMAÇÃO DE ENTRADA DAS SEÇÕES
+   ========================================================= */
+let observador = null;
+
+if ("IntersectionObserver" in window) {
+    observador = new IntersectionObserver(function (entradas) {
+        entradas.forEach(function (entrada) {
+            if (entrada.isIntersecting) {
+                entrada.target.classList.add("visivel");
+                observador.unobserve(entrada.target);
+            }
+        });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+}
+
+function prepararReveal(escopo) {
+    const alvos = (escopo || document).querySelectorAll(".reveal");
+    alvos.forEach(function (alvo) {
+        if (observador) {
+            alvo.classList.remove("visivel");
+            observador.observe(alvo);
+        } else {
+            alvo.classList.add("visivel");
+        }
+    });
+}
+
+/* =========================================================
+   4. FAQ (sanfona)
+   ========================================================= */
+document.querySelectorAll(".faq-pergunta").forEach(function (botao) {
+    botao.addEventListener("click", function () {
+        const item = botao.closest(".faq-item");
+        const resposta = item.querySelector(".faq-resposta");
+        const jaAberto = item.classList.contains("aberto");
+
+        /* Fecha os outros */
+        document.querySelectorAll(".faq-item.aberto").forEach(function (outro) {
+            outro.classList.remove("aberto");
+            outro.querySelector(".faq-resposta").style.maxHeight = null;
+            outro.querySelector(".faq-pergunta").setAttribute("aria-expanded", "false");
+        });
+
+        if (!jaAberto) {
+            item.classList.add("aberto");
+            resposta.style.maxHeight = resposta.scrollHeight + "px";
+            botao.setAttribute("aria-expanded", "true");
+        }
+    });
+});
+
+/* =========================================================
+   5. MODAL INTELIGENTE DE AGENDAMENTO
+   Nenhum botão do site abre o WhatsApp direto: todos passam por aqui.
+   ========================================================= */
+const modal = document.getElementById("modal-agendamento");
+const caixaModal = modal.querySelector(".modal");
+const campoNome = document.getElementById("campo-nome");
+const grupoTratamentos = document.getElementById("grupo-tratamentos");
+const alerta = document.getElementById("modal-alerta");
+const alertaTexto = document.getElementById("modal-alerta-texto");
+const botaoContinuar = document.getElementById("botao-continuar");
+const botaoFecharModal = document.getElementById("fechar-modal");
+
+let elementoQueAbriu = null;
+
+function limparAlerta() {
+    alerta.classList.remove("visivel");
+    campoNome.classList.remove("erro");
+    grupoTratamentos.classList.remove("erro");
+}
+
+function mostrarAlerta(mensagem) {
+    alertaTexto.textContent = mensagem;
+    alerta.classList.remove("visivel");
+    /* força o reinício da animação */
+    void alerta.offsetWidth;
+    alerta.classList.add("visivel");
+}
+
+function abrirModal(gatilho) {
+    elementoQueAbriu = gatilho || null;
+    limparAlerta();
+
+    /* Se o botão veio de uma página de procedimento, já marca aquele tratamento */
+    const preSelecionado = gatilho && gatilho.dataset ? gatilho.dataset.tratamento : null;
+    if (preSelecionado) {
+        const caixa = grupoTratamentos.querySelector('input[value="' + preSelecionado + '"]');
+        if (caixa) caixa.checked = true;
+    }
+
+    modal.classList.add("aberto");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("no-scroll");
+
+    /* No desktop o foco vai para o campo Nome. No celular, não —
+       para o teclado não subir e cobrir o modal na hora que abre. */
+    const telaPequena = window.matchMedia("(max-width: 720px)").matches;
+    window.setTimeout(function () {
+        if (telaPequena) {
+            botaoFecharModal.focus();
+        } else {
+            campoNome.focus();
+        }
+    }, 260);
+}
+
+function fecharModal() {
+    modal.classList.remove("aberto");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("no-scroll");
+    limparAlerta();
+
+    if (elementoQueAbriu && typeof elementoQueAbriu.focus === "function") {
+        elementoQueAbriu.focus();
+    }
+    elementoQueAbriu = null;
+}
+
+/* Todos os botões com a classe js-abrir-modal abrem o modal */
+document.querySelectorAll(".js-abrir-modal").forEach(function (botao) {
+    botao.addEventListener("click", function (evento) {
+        evento.preventDefault();
+        abrirModal(botao);
+    });
+});
+
+botaoFecharModal.addEventListener("click", fecharModal);
+
+/* Clique fora da caixa fecha o modal */
+modal.addEventListener("click", function (evento) {
+    if (evento.target === modal) {
+        fecharModal();
+    }
+});
+
+/* ESC fecha o modal */
+document.addEventListener("keydown", function (evento) {
+    if (evento.key === "Escape" && modal.classList.contains("aberto")) {
+        fecharModal();
+    }
+});
+
+/* Prende o foco dentro do modal enquanto ele estiver aberto */
+caixaModal.addEventListener("keydown", function (evento) {
+    if (evento.key !== "Tab") return;
+
+    const focaveis = caixaModal.querySelectorAll(
+        'button, input, a[href], [tabindex]:not([tabindex="-1"])'
+    );
+    if (!focaveis.length) return;
+
+    const primeiro = focaveis[0];
+    const ultimo = focaveis[focaveis.length - 1];
+
+    if (evento.shiftKey && document.activeElement === primeiro) {
+        evento.preventDefault();
+        ultimo.focus();
+    } else if (!evento.shiftKey && document.activeElement === ultimo) {
+        evento.preventDefault();
+        primeiro.focus();
+    }
+});
+
+/* O link da política dentro do modal fecha o modal antes de navegar */
+document.getElementById("link-politica").addEventListener("click", function () {
+    fecharModal();
+});
+
+/* Limpa o alerta assim que a pessoa corrige alguma coisa */
+campoNome.addEventListener("input", limparAlerta);
+grupoTratamentos.addEventListener("change", limparAlerta);
+
+/* Enter no campo de nome já tenta continuar */
+campoNome.addEventListener("keydown", function (evento) {
+    if (evento.key === "Enter") {
+        evento.preventDefault();
+        botaoContinuar.click();
+    }
+});
+
+/* =========================================================
+   6. MONTAGEM DA MENSAGEM E ENVIO PARA O WHATSAPP
+   ========================================================= */
+
+/* Junta a lista no português correto:
+   1 item  -> "A"
+   2 itens -> "A e B"
+   3 itens -> "A, B e C" */
+function listarEmTexto(itens) {
+    if (itens.length === 1) return itens[0];
+    return itens.slice(0, -1).join(", ") + " e " + itens[itens.length - 1];
+}
+
+function abrirWhatsApp(nome, tratamentos, querAvaliacao) {
+    let mensagem = "Olá, Camilla! Meu nome é " + nome + " e vim pelo site. ";
+
+    if (tratamentos.length > 0) {
+        mensagem += "Tenho interesse em conhecer mais sobre " + listarEmTexto(tratamentos) +
+                    " e gostaria de agendar uma avaliação.";
+    } else if (querAvaliacao) {
+        mensagem += "Ainda não sei qual tratamento é o ideal para mim e gostaria de agendar uma avaliação.";
+    }
+
+    const url = "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(mensagem);
+
+    /* window.open funciona no Android e no iPhone porque é chamado
+       dentro do clique. Se o navegador bloquear, cai para o location. */
+    const janela = window.open(url, "_blank");
+    if (!janela) {
+        window.location.href = url;
+    }
+}
+
+botaoContinuar.addEventListener("click", function () {
+    limparAlerta();
+
+    /* 1. Validar o nome */
+    const nome = campoNome.value.trim();
+    if (nome.length < 2) {
+        campoNome.classList.add("erro");
+        mostrarAlerta("Digite seu nome para continuar.");
+        campoNome.focus();
+        return;
+    }
+
+    /* 2. Validar os tratamentos */
+    const marcados = Array.from(
+        grupoTratamentos.querySelectorAll('input[name="tratamento"]:checked')
+    );
+
+    if (marcados.length === 0) {
+        grupoTratamentos.classList.add("erro");
+        mostrarAlerta("Escolha pelo menos um tratamento de interesse.");
+        return;
+    }
+
+    /* 3. Separar "Ainda não sei" do resto e montar a lista */
+    let querAvaliacao = false;
+    const tratamentos = [];
+
+    marcados.forEach(function (item) {
+        if (item.dataset.avaliacao === "true") {
+            querAvaliacao = true;
+            return;
+        }
+        tratamentos.push(item.dataset.mensagem || item.value);
+    });
+
+    /* 4. Gerar a mensagem e abrir o WhatsApp */
+    abrirWhatsApp(nome, tratamentos, querAvaliacao);
+
+    /* 5. Fecha o modal e limpa para o próximo uso */
+    fecharModal();
+    campoNome.value = "";
+    marcados.forEach(function (item) { item.checked = false; });
+});
+
+/* =========================================================
+   7. INICIALIZAÇÃO
+   ========================================================= */
+document.getElementById("ano-atual").textContent = new Date().getFullYear();
+mostrarPagina(slugAtual(), false);
+prepararReveal(document);
+</script>
+
+</body>
+</html>

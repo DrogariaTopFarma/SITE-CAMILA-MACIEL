@@ -1,0 +1,254 @@
+========================================================================
+SITE CAMILLA MACIEL - ESTETICA AVANCADA
+Manual de uso - leia com calma, esta tudo explicado passo a passo
+========================================================================
+
+
+------------------------------------------------------------------------
+1. O QUE TEM DENTRO DESTA PASTA
+------------------------------------------------------------------------
+
+site-camilla-maciel/
+   |
+   |-- index.html ............... A pagina do site (todo o conteudo/textos)
+   |-- LEIA-ME.txt .............. Este arquivo que voce esta lendo
+   |
+   |-- css/
+   |     |-- estilo.css ......... Todas as cores, fontes e layout
+   |
+   |-- js/
+   |     |-- script.js .......... Navegacao, FAQ e o modal do WhatsApp
+   |
+   |-- img/
+         |-- LEIA-ME-IMAGENS.txt  Onde colocar o logo e as fotos
+
+IMPORTANTE: os 3 arquivos precisam ficar sempre nessas pastas, com esses
+nomes. Se voce mudar o nome da pasta "css" ou tirar o estilo.css de
+dentro dela, o site fica sem cor nenhuma (aparece so texto preto no
+fundo branco). Se isso acontecer, foi isso.
+
+
+------------------------------------------------------------------------
+2. COMO ABRIR O SITE NO COMPUTADOR
+------------------------------------------------------------------------
+
+1) Descompacte o arquivo ZIP:
+   - Clique com o botao DIREITO no arquivo ZIP
+   - Escolha "Extrair tudo..." (Windows) ou "Abrir com > Utilitario de
+     Arquivo" (Mac)
+   - Confirme
+
+2) Abra a pasta "site-camilla-maciel" que apareceu
+
+3) De DOIS CLIQUES no arquivo "index.html"
+
+4) O site abre no seu navegador (Chrome, Edge, Safari)
+
+Nao precisa instalar nada. Nao precisa de programa nenhum.
+So precisa de internet para carregar as fontes e os icones.
+
+
+------------------------------------------------------------------------
+3. COMO EDITAR OS TEXTOS (os campos [PREENCHER])
+------------------------------------------------------------------------
+
+Existem 53 lugares marcados com [PREENCHER] no arquivo index.html.
+Eles aparecem no site em dourado com sublinhado tracejado.
+
+PASSO A PASSO:
+
+1) Clique com o botao DIREITO no arquivo "index.html"
+2) Escolha "Abrir com"
+3) Escolha "Bloco de Notas" (Windows) ou "TextEdit" (Mac)
+   -> NAO abra com o Word. O Word estraga o arquivo.
+4) Aperte as teclas CTRL + F ao mesmo tempo (Mac: CMD + F)
+5) Digite: PREENCHER
+6) Clique em "Localizar proxima" para ir pulando de um em um
+
+O QUE APAGAR E O QUE ESCREVER:
+
+   ANTES:
+   <p><span class="preencher">[PREENCHER]</span> - e-mail responsavel.</p>
+
+   DEPOIS:
+   <p>contato@camillamaciel.com.br</p>
+
+Apague TUDO desde <span class="preencher"> ate </span>, incluindo essas
+duas partes, e escreva o texto de verdade no lugar.
+
+7) Salve com CTRL + S (Mac: CMD + S)
+8) Volte no navegador e aperte F5 para atualizar
+
+
+ATENCAO NA HORA DE SALVAR:
+- Se usar "Salvar como", em "Tipo" escolha "Todos os arquivos" e mantenha
+  o nome terminando em .html (nao pode virar index.html.txt)
+- No campo "Codificacao" escolha UTF-8, senao os acentos viram simbolos
+
+
+------------------------------------------------------------------------
+4. OS DOIS LINKS DO INSTAGRAM
+------------------------------------------------------------------------
+
+Procure no index.html (CTRL + F) por:  href="[PREENCHER]"
+
+Aparecem 2 vezes: um na pagina Conteudos e um no rodape.
+Troque por, exemplo:  href="https://instagram.com/seuusuario"
+
+
+------------------------------------------------------------------------
+5. COMO TROCAR O EMBLEMA PELO SEU LOGO DE VERDADE
+------------------------------------------------------------------------
+
+O circulo dourado com "CM" na home foi desenhado por codigo.
+Para usar a imagem real do seu logo:
+
+1) Salve seu logo dentro da pasta img/ com o nome: logo.png
+2) Abra o index.html no Bloco de Notas
+3) Aperte CTRL + F e procure por:  <div class="emblema"
+4) Apague desde <div class="emblema" aria-hidden="true"> ate o </div>
+   que fecha esse bloco (fica logo depois de </svg>)
+5) Escreva no lugar:
+
+   <div class="emblema"><img src="img/logo.png" alt="Camilla Maciel - Estetica Avancada" /></div>
+
+6) Salve e atualize o navegador com F5
+
+
+------------------------------------------------------------------------
+6. COMO TROCAR O NUMERO DO WHATSAPP (se um dia precisar)
+------------------------------------------------------------------------
+
+O numero aparece em 3 lugares. Troque nos 3:
+
+1) js/script.js - primeira linha de codigo:
+      const whatsappNumber = "5521998026128";
+
+2) index.html - pagina Contato:
+      <p>(21) 99802-6128</p>
+
+3) index.html - rodape:
+      (21) 99802-6128
+
+O formato no script.js e sempre: 55 + DDD + numero, tudo junto, sem
+espaco, sem parenteses e sem traco.
+
+
+------------------------------------------------------------------------
+7. COMO TESTAR SE ESTA TUDO FUNCIONANDO
+------------------------------------------------------------------------
+
+Faca esses 8 testes na ordem:
+
+[ ] 1. Clique no botao dourado "Agendar avaliacao" no topo
+       -> Abre a janelinha "Vamos comecar?"
+
+[ ] 2. Sem digitar nada, clique em "Continuar para o WhatsApp"
+       -> Aparece o aviso vermelho "Digite seu nome para continuar."
+       -> O WhatsApp NAO pode abrir
+
+[ ] 3. Digite "Joao" e clique de novo em "Continuar para o WhatsApp"
+       -> Aparece "Escolha pelo menos um tratamento de interesse."
+
+[ ] 4. Marque "Preenchimento Labial" e "Harmonizacao Facial"
+       -> As caixinhas ficam douradas com um V
+
+[ ] 5. Clique em "Continuar para o WhatsApp"
+       -> O WhatsApp abre com a mensagem citando os DOIS tratamentos
+
+[ ] 6. Repita marcando so "Ainda nao sei / Gostaria de uma avaliacao"
+       -> A mensagem muda para "Ainda nao sei qual tratamento e o ideal
+          para mim e gostaria de agendar uma avaliacao."
+
+[ ] 7. Teste o botao verde flutuante (canto inferior direito), o botao
+       do rodape e os botoes de cada pagina de procedimento
+       -> TODOS abrem o mesmo modal. Nenhum abre o WhatsApp direto.
+
+[ ] 8. Clique em Home, Sobre, Procedimentos, Conteudos, FAQ e Contato
+       -> Todas trocam de pagina sem recarregar e voltam para o topo
+
+
+------------------------------------------------------------------------
+8. COMO TESTAR NO CELULAR
+------------------------------------------------------------------------
+
+Jeito rapido: mande a pasta compactada (ZIP) para voce mesma pelo
+WhatsApp, abra no celular, descompacte e toque em index.html.
+
+Jeito melhor (testa igual vai ficar de verdade): publique o site.
+Veja o item 9.
+
+
+------------------------------------------------------------------------
+9. COMO COLOCAR O SITE NO AR (de graca)
+------------------------------------------------------------------------
+
+A forma mais simples, sem terminal e sem programa:
+
+1) Entre em  https://app.netlify.com/drop
+2) Arraste a PASTA INTEIRA "site-camilla-maciel" para dentro da area
+   indicada na tela
+3) Espere alguns segundos
+4) O site fica no ar num endereco tipo:  nome-aleatorio.netlify.app
+5) Voce pode trocar esse endereco depois nas configuracoes do Netlify
+
+Para usar um dominio proprio (ex: camillamaciel.com.br) voce precisa
+comprar o dominio (registro.br) e apontar para o Netlify. Isso e um
+passo separado, me chame quando chegar nessa parte.
+
+
+------------------------------------------------------------------------
+10. ERROS MAIS COMUNS
+------------------------------------------------------------------------
+
+PROBLEMA: O site abriu sem cor nenhuma, so texto preto no branco.
+CAUSA:    A pasta css/ nao esta junto do index.html, ou o arquivo mudou
+          de nome.
+SOLUCAO:  Confira se existe css/estilo.css na mesma pasta do index.html.
+
+PROBLEMA: Os botoes nao abrem o modal, nada acontece ao clicar.
+CAUSA:    A pasta js/ nao esta junto, ou o script.js mudou de nome.
+SOLUCAO:  Confira se existe js/script.js na mesma pasta do index.html.
+
+PROBLEMA: Os acentos viraram simbolos estranhos (Ã©, Ã§).
+CAUSA:    Salvou o arquivo em outra codificacao.
+SOLUCAO:  Salve de novo escolhendo UTF-8.
+
+PROBLEMA: Editei, salvei, mas o site continua igual.
+CAUSA 1:  Salvou como .txt sem querer.
+SOLUCAO:  Confira o nome do arquivo. Tem que ser index.html.
+CAUSA 2:  O navegador guardou a versao antiga.
+SOLUCAO:  Aperte CTRL + F5 (Mac: CMD + SHIFT + R).
+
+PROBLEMA: A pagina ficou toda quebrada depois que editei.
+CAUSA:    Apagou uma aspa, um < ou um > sem querer.
+SOLUCAO:  Aperte CTRL + Z varias vezes para desfazer.
+
+PROBLEMA: As letras estao diferentes e os icones sumiram.
+CAUSA:    Voce esta sem internet.
+SOLUCAO:  Normal. As fontes e os icones vem da internet.
+
+
+------------------------------------------------------------------------
+11. O QUE AINDA FALTA
+------------------------------------------------------------------------
+
+Os 53 campos [PREENCHER] esperam informacoes que eu nao tinha e nao
+podia inventar:
+
+- Bio da Camilla, formacao e registro profissional
+- Enderecos completos das duas unidades
+- Horarios de atendimento
+- Instagram
+- E-mail para a politica de privacidade
+- Produtos, tecnicas, duracao e contraindicacoes de cada procedimento
+- Se a avaliacao e cobrada, formas de pagamento e politica de remarcacao
+- Titulos e resumos dos conteudos
+- Fotos
+
+Nao foram incluidos depoimentos nem espaco de "antes e depois", porque
+a publicidade em estetica no Brasil tem restricoes dos conselhos
+profissionais sobre esse tipo de imagem. Vale confirmar com o seu
+conselho antes de adicionar.
+
+========================================================================

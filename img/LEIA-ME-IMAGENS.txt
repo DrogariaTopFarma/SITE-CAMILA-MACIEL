@@ -1,0 +1,56 @@
+========================================================================
+PASTA DE IMAGENS
+========================================================================
+
+Coloque aqui todas as imagens do site.
+
+NOMES SUGERIDOS (use exatamente estes para facilitar):
+
+   logo.png .................... Seu logo (o circulo dourado CM)
+   camilla-home.jpg ............ Foto da Camilla que aparece na Home
+   camilla-sobre.jpg ........... Foto da Camilla na pagina Sobre
+   preenchimento-labial.jpg .... Foto da pagina Preenchimento Labial
+   harmonizacao-facial.jpg ..... Foto da pagina Harmonizacao Facial
+   harmonizacao-corporal.jpg ... Foto da pagina Harmonizacao Corporal
+   emagrecimento.jpg ........... Foto da pagina Emagrecimento
+
+
+COMO TROCAR UM QUADRO CINZA POR UMA FOTO
+------------------------------------------------------------------------
+
+No site, os lugares de foto aparecem como um retangulo azul com um
+icone de imagem e a palavra [PREENCHER].
+
+1) Coloque sua foto nesta pasta img/
+2) Abra o index.html no Bloco de Notas
+3) Aperte CTRL + F e procure por: moldura-foto
+4) Voce vai achar blocos assim:
+
+   <div class="moldura-foto">
+       <span>
+           <i class="fa-solid fa-image" aria-hidden="true"></i>
+           Foto do procedimento<br /><span class="preencher">[PREENCHER]</span>
+       </span>
+   </div>
+
+5) Apague o bloco inteiro e escreva no lugar:
+
+   <div class="moldura-foto">
+       <img src="img/preenchimento-labial.jpg" alt="Preenchimento labial" />
+   </div>
+
+6) Troque o nome do arquivo depois de img/ pelo nome da sua foto
+7) Salve e atualize o navegador com F5
+
+O quadro corta a foto sozinho no formato certo (retrato 4x5), entao
+nao precisa redimensionar nada antes.
+
+
+DICAS DE TAMANHO
+------------------------------------------------------------------------
+
+- Fotos verticais ficam melhor (formato retrato)
+- Largura ideal: entre 800 e 1200 pixels
+- Formato .jpg para fotos, .png para o logo (fundo transparente)
+- Deixe cada arquivo com menos de 500 KB, senao o site fica lento
+  no celular. Para diminuir sem perder qualidade, use squoosh.app
